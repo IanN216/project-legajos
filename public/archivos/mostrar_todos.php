@@ -1,0 +1,1 @@
+// aca deberá estat la tabla que ve la rectora de todos los usuarios

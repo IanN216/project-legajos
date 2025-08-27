@@ -1,0 +1,105 @@
+/* Fondo con degradado */
+html, body {
+    /*azul marino oscuro > gris claro 0° lineal */
+    height: 100%;
+    background-attachment: fixed;
+    background-position: cover;
+    background-repeat:no-repeat;
+    background: rgb(137,136,145);
+    background: linear-gradient(0deg, rgba(137,136,145,1) 0%, rgba(211,216,233,1) 100%);
+    font-family: Arial, sans-serif;
+    max-width: 100%; /* La imagen no superará el ancho del formulario */
+    height: auto; /* Mantiene la proporción */
+}
+
+/* Contenedor principal */
+.content-container {
+    max-width: 940px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); */
+    box-shadow: 10px 10px 10px rgba(10, 0, 0, 0.4);
+}
+
+/* Estilos del encabezado */
+h2 {
+    font-size: 1.8em;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #11212d;
+}
+
+/* Formulario de búsqueda */
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.buscador {
+    height: 30px;
+    border-radius: 8px; /* Ajuste del radio para bordes más suaves */
+    text-align: center;
+    width: 100%; /* Ajusta la anchura para pantallas más pequeñas */
+    max-width: 300px; /* Limita el tamaño en pantallas grandes */
+    background-color: #f9f9f9;
+    border: 2px solid #ccc; /* Borde más sutil */
+    margin: 10px;
+    padding: 5px 10px; /* Reducción del padding para tamaño más compacto */
+    box-sizing: border-box;
+    box-shadow: 2px 2px 5px rgba(88, 88, 88, 0.3); /* Sombra sutil */
+}
+.button4 {
+    padding: 8px 12px;
+    margin-left: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.button4:hover {
+    background-color: #4b7d4e;
+}
+
+/* Tabla de usuarios */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+th {
+    font-size: larger;
+    background-color: #253745;
+    color: #ccd0cf;
+}
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Estilos responsivos para pantallas más pequeñas */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.5em;
+    }
+    .buscador {
+        width: 100%;
+    }
+    .button4 {
+        margin-top: 10px;
+        width: 100%;
+    }
+    table, th, td {
+        font-size: 0.9em;
+    }
+}

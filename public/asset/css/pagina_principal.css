@@ -1,0 +1,171 @@
+body {
+    background-attachment: fixed;
+    background-image: url('../images/fondo3.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-position: center center; */
+    height: 100%;
+    /* margin: 0; */
+    /* overflow-x: hidden; */
+}
+
+.main-content {
+    display: grid;
+    grid-template-areas: 
+        'left left welcome welcome welcome right right'
+        'left left main main main right right'
+        'left left main main main right right'
+        'left left btn1 btn2 btn3 right right';
+    gap: 10px;
+    /* background-color: rgba(33, 150, 243, 0.8);  */
+    padding: 10px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin-top: 2.5cm;
+    overflow: hidden;
+}
+
+.main-content > div {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 20px;
+    /* background-color: rgba(255, 255, 255, 0.5); */
+}
+.main-content > div > a {
+    font-size: larger;
+    padding: 15px;
+    color:#9ba8ab;
+    text-decoration: none;
+    background-color: #11212d;
+    border: solid 4px #4a5c6a;
+    border-radius: 10%;
+}
+.main-content > div > a:hover {
+    color: #ccd0cf;
+    background-color: #4a5c6a;
+    border: solid 4px #9ba8ab;
+    box-shadow: 0 0 10 #ccd0cf;
+    left: 100px;
+    transition: width 30px;
+}
+#item1 > h1 {
+    color: antiquewhite;
+    text-shadow: rgb(84, 84, 84);
+    font-size: 1cm;
+}
+
+#item1 { grid-area: welcome;}
+#item2 { grid-area: main;}
+#item3 { grid-area: left;}
+#item4 { grid-area: right;}
+#item5 { grid-area: btn1;}
+#item6 { grid-area: btn2;}
+#item7 { grid-area: btn3;}
+
+
+/*ajusta el tamaño para tabletas*/
+@media (max-width: 768px) {
+    body {
+        background-position-y: 12em;
+    }
+    .main-content {
+        grid-template-areas:
+        'welcome'
+        'main'
+        'btn1'
+        'btn2'
+        'btn3';
+    }
+    #item3, #item4 {
+        display: none;
+    }
+}
+
+/*ajusta el tamaño para celulares*/
+@media (max-width: 480px) {
+    .main-content > div {
+        padding: 10px 0;
+        font-size: 16px;
+    }
+body {
+    background-image: url('../images/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.main-content {
+    display: grid;
+    grid-template-areas: 
+        'left left welcome welcome welcome right right'
+        'left left main main main right right'
+        'left left btn1 btn2 btn3 right right';
+    gap: 5px;
+    /* background-color: rgba(33, 150, 243, 0.8);  */
+    padding: 10px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin-top: 2.5cm;
+    overflow: hidden;
+}
+
+.main-content > div {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 20px;
+    /* background-color: rgba(255, 255, 255, 0.5); */
+}
+.main-content > div > a {
+    color:black;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 10%;
+}
+.main-content > div > a:hover {
+    color: antiquewhite;
+    left: 100px;
+    transition: width 30px;
+}
+#item1 > h1 {
+    color: antiquewhite;
+    text-shadow: rgb(84, 84, 84);
+    font-size: 1cm;
+}
+
+#item1 { grid-area: welcome; background-color: rgba(43, 164, 34, 0.5); border-radius: 10px;}
+#item2 { grid-area: main;}
+#item3 { grid-area: left;}
+#item4 { grid-area: right;}
+#item5 { grid-area: btn1;}
+#item6 { grid-area: btn2;}
+#item7 { grid-area: btn3;}
+
+
+/*ajusta el tamaño para tabletas*/
+@media (max-width: 768px) {
+    body {
+        background-position-y: 13em;
+    }
+    .main-content {
+        grid-template-areas:
+        'welcome'
+        'main'
+        'btn1'
+        'btn2'
+        'btn3';
+    }
+    #item3, #item4 {
+        display: none;
+    }
+}
+
+/*ajusta el tamaño para celulares*/
+@media (max-width: 480px) {
+    .main-content > div {
+        padding: 10px 0;
+        font-size: 16px;
+    }
+}
+}
